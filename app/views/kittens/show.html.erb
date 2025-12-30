@@ -1,0 +1,7 @@
+<%= render "shared/header" %>
+<%= link_to "Create new cat", new_kitten_path%>
+
+<div><%= @kitten.name %></div>
+
+<%= link_to "Edit cat", edit_kitten_path(@kitten) %>
+<%= button_to "Delete cat", @kitten, method: :delete, data: {turbo_confirm: "#{@kitten.name} will be delete" }%>

@@ -1,0 +1,9 @@
+<%= render "shared/header" %>
+
+<%= link_to "Create new cat", new_kitten_path%>
+<% @kittens.each do |kitten|%>
+    <div class="kitten_container">
+        <div><%= kitten.name %></div>
+        <%= link_to "view more about #{kitten.name}", kitten %>
+    </div>
+<% end %>

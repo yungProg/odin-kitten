@@ -24,6 +24,8 @@
   </head>
 
   <body>
+    <p><%= flash.now[:error] %></p>
+    <p><%= flash[:notice] %></p>
     <%= yield %>
   </body>
 </html>

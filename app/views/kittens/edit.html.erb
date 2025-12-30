@@ -1,0 +1,6 @@
+<%= render "shared/header" %>
+
+<h2>Edit kitten</h2>
+
+<%= render "shared/form", kitten: @kitten%>
+<%= button_to "Delete cat", @kitten, method: :delete, data: {turbo_confirm: "Cat will be deleted" } %>
